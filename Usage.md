@@ -30,7 +30,7 @@ myCjs.add(myHandler);
 myCjs.remove('messageName');
 ```
 
-### 3.Join the party
+### 3. Join the party
 ```javascript
 // join the party
 myCjs.join('roomName');
@@ -38,3 +38,10 @@ myCjs.join('roomName');
 // go home
 myCjs.leave();
 ```
+
+### 4. More
+// on ready emit message
+
+// on closed emit message
+
+// on 
