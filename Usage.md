@@ -7,10 +7,15 @@ myCjs = new cjs.cjs();
 ### 2. Join the party
 ```javascript
 // join the party
-myCjs.join('roomName', function(){window.console.log("room ready! should I push data or as for data?");});
+myCjs.join('roomName',
+           function(){
+             window.console.log("room ready! should I push data or as for data?");
+           });
 
 // go home
-myCjs.leave(function(){window.console.log("you left the room, anything else I can do for you sir?");});
+myCjs.leave(function(){
+              window.console.log("you left the room, anything else I can do for you sir?");
+            });
 ```
 
 ### 3. Connect events
