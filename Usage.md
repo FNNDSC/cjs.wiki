@@ -5,7 +5,7 @@
 myCjs = new cjs.cjs();
 ```
 
-### 2. Connect
+### 2. Connect events
 A handler is composed of 3 elements:
 
 **name**: the name of the message to be sent/received.
