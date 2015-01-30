@@ -4,8 +4,16 @@
 ```javascript
 myCjs = new cjs.cjs();
 ```
+### 2. Join the party
+```javascript
+// join the party
+myCjs.join('roomName');
 
-### 2. Connect events
+// go home
+myCjs.leave();
+```
+
+### 3. Connect events
 A handler is composed of 3 elements:
 
 **name**: the name of the message to be sent/received.
@@ -38,16 +46,6 @@ handlers.push(id);
 handlerIndex = handlers.indexOf("myHandlerID");
 myCjs.remove('messageName', handlerIndex);
 ```
-
-### 3. Join the party
-```javascript
-// join the party
-myCjs.join('roomName');
-
-// go home
-myCjs.leave();
-```
-
 ### 4. More
 // on ready emit message
 
