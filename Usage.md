@@ -42,7 +42,7 @@ myHandler = {
   target: 'viewer1'
   callback: function(message){
     window.console.log('messageName received! ' + message);
-  };
+  }
 }
 
 // add a handler
