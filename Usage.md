@@ -1,11 +1,11 @@
 # Usage
 
-### 1. Create a cjs element on the client
+### 1. Create
 ```javascript
 myCjs = new cjs.cjs();
 ```
 
-### 2. Connect messages and handlers
+### 2. Connect
 A handler is composed of 3 elements:
 
 **name**: the name of the message to be sent/received.
@@ -23,5 +23,18 @@ myHandler = {
   };
 }
 
+// add a handler
 myCjs.add(myHandler);
+
+// remove it
+myCjs.remove('messageName');
+```
+
+### 3.Join the party
+```javascript
+// join the party
+myCjs.join('roomName');
+
+// go home
+myCjs.leave();
 ```
