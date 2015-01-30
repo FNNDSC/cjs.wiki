@@ -46,7 +46,7 @@ handlers.push(id);
 handlerIndex = handlers.indexOf("myHandlerID");
 myCjs.remove('messageName', handlerIndex);
 ```
-### 4. Room owner
+### 4. Data synchronization
 
 // This is the person who created the room. It might be useful to synchronize a scene when more users enter the room.
 // makes everything more complicated and bandwith not an issue.
