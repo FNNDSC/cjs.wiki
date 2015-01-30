@@ -14,6 +14,10 @@ A handler is composed of 3 elements:
 
 **callback**: the function to be executed after the message is received.
 
+With the following approach, we we add/remove viewer from the **scene**, we also add/remove its handlers. This is very flexible.
+
+_**Can we add more than one callback and remove it for the same message??**_
+
 ```javascript
 myHandler = {
   name: 'messageName',
@@ -27,7 +31,7 @@ myHandler = {
 myCjs.add(myHandler);
 
 // remove it
-myCjs.remove('messageName');
+myCjs.remove('messageName', target);
 ```
 
 ### 3. Join the party
