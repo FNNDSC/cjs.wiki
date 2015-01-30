@@ -17,12 +17,15 @@ A handler is composed of 3 elements:
 With the following approach, we we add/remove viewer from the **scene**, we also add/remove its handlers. This is very flexible.
 
 _**Can we add more than one callback and remove it for the same message??**_
-_TogetherJS._listeners_
+_TogetherJS._listeners_ - yes, just have to keep track when adding handlers:
 
 ```javascript
+var handlers = [];
+
 myHandler = {
+  id: 'myHandlerID',
   name: 'messageName',
-  target: 'viewObject :)'
+  target: 'viewer1'
   callback: function(message){
     window.console.log('messageName received! ' + message);
   };
@@ -30,9 +33,11 @@ myHandler = {
 
 // add a handler
 myCjs.add(myHandler);
+handlers.push(id);
 
 // remove it
-myCjs.remove('messageName', target);
+handlerIndex = handlers.indexOf("myHandlerID");
+myCjs.remove('messageName', handlerIndex);
 ```
 
 ### 3. Join the party
