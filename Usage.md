@@ -26,6 +26,8 @@ With the following approach, we we add/remove viewer from the **scene**, we also
 
 **!IMPORTANT! We need to keep track of each handler to be able to remove it properly.**
 
+Maybe id can just be the target's ID.
+
 ```javascript
 var handlers = [];
 
