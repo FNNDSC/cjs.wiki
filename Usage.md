@@ -46,9 +46,14 @@ handlers.push(id);
 handlerIndex = handlers.indexOf("myHandlerID");
 myCjs.remove('messageName', handlerIndex);
 ```
-### 4. More
-// on ready emit message
+### 4. Room owner
 
-// on closed emit message
+// This is the person who created the room. It might be useful to synchronize a scene when more users enter the room.
+// makes everything more complicated and bandwith not an issue.
 
-// on 
+1. Owner creates the room
+2. On ready, uploads the data to a shared location
+3. On uploaded, send a message to everybody in the room so they can grab it.
+4. Somebody else joins, sends a message "getData/syncData"
+5. Receives a message and knows how to handle it.
+6. How do we handle viewer specific data...?
