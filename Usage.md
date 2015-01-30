@@ -9,12 +9,12 @@ myCjs = new cjs.cjs();
 // join the party
 myCjs.join('roomName',
            function(){
-             window.console.log("room ready! should I push data or as for data?");
+             window.console.log("room ready!");
            });
 
 // go home
 myCjs.leave(function(){
-              window.console.log("you left the room, anything else I can do for you sir?");
+              window.console.log("you left the room...");
             });
 ```
 
