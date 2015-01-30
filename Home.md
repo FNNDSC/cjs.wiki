@@ -1,4 +1,4 @@
 # Welcome to the cjs wiki!
 ## Getting started
-## Specifications
+## [Specifications|specifications]
 ## Guidelines
