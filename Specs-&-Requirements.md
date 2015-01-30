@@ -14,3 +14,7 @@ Just audio, video takes room and we do not want to re-do skype.
 Need our TURN server to bypass firewalls/nats
 
 http://www.html5rocks.com/en/tutorials/webrtc/basics/
+
+## 4. Style
+
+Something as togetherJS or as Google Hangout??
