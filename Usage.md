@@ -17,6 +17,7 @@ A handler is composed of 3 elements:
 With the following approach, we we add/remove viewer from the **scene**, we also add/remove its handlers. This is very flexible.
 
 _**Can we add more than one callback and remove it for the same message??**_
+_TogetherJS._listeners_
 
 ```javascript
 myHandler = {
