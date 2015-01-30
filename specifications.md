@@ -3,12 +3,9 @@
 1. Easy
 
 2. Share cursor?
-
-Not accurate anyway.
-
-Too many cursors on the screen.
-
-Purpose is only to show a region in a 2D/3Drenderer, so the visualization library should handle it.
+* Not accurate anyway.
+* Too many cursors on the screen.
+* Purpose is only to show a region in a 2D/3Drenderer, so the visualization library should handle it.
 
 3. Voice, videos?
 
