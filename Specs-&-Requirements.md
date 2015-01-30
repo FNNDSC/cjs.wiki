@@ -18,3 +18,12 @@ http://www.html5rocks.com/en/tutorials/webrtc/basics/
 ## 4. Style
 
 Something as togetherJS or as Google Hangout??
+
+## 5. Push all data at beginning?
+
+Or Somebody can drag and drop data and others can see it?
+
+Trying to figure out if we have all what we need in the functions defined in "Getting Started".
+
+new viewer, create viewer, push data and then send message "new viewer... data..." and call back should be able to: create viewer, get data, connect event/handlers
+also remove viewer event.
