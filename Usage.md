@@ -10,12 +10,12 @@ myCjs = new cjs.cjs();
 myCjs.join('roomName',
            function(){
              window.console.log("room ready!");
-           });
+});
 
 // go home
 myCjs.leave(function(){
               window.console.log("you left the room...");
-            });
+});
 ```
 
 ### 3. Connect events
