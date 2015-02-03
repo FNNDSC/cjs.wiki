@@ -6,16 +6,21 @@ myCjs = new cjs.cjs();
 ```
 ### 2. Join the party
 ```javascript
-// join the party
-myCjs.join('roomName',
-           function(){
+// callback to be called on cjs is ready
+myCjs.ready = function(){
              window.console.log("room ready!");
-});
+};
+
+// callback to be called on cjs is closed
+myCjs.closed = function(){
+             window.console.log("room closed!");
+};
+
+// join the party
+myCjs.join('roomName');
 
 // go home
-myCjs.leave(function(){
-              window.console.log("you left the room...");
-});
+myCjs.join('');
 ```
 
 ### 3. Connect events
