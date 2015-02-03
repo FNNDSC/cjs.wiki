@@ -8,12 +8,12 @@ myCjs = new cjs.cjs();
 ```javascript
 // callback to be called on cjs is ready
 myCjs.ready = function(){
-             window.console.log("room ready!");
+  window.console.log("room ready!");
 };
 
 // callback to be called on cjs is closed
 myCjs.closed = function(){
-             window.console.log("room closed!");
+  window.console.log("room closed!");
 };
 
 // join the party
